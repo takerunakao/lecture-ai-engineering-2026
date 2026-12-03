@@ -1,0 +1,9 @@
+{
+  "kind": "apply",
+  "label": "manual_drill_setup_01",
+  "recorded_at_utc": "2026-12-01T23:48:40.810948+00:00",
+  "status": "completed",
+  "summary": "Apply complete! Resources: 1 added, 0 changed, 0 destroyed.",
+  "apply_wall_seconds": 13.862,
+  "plan_sha256": "05392546118db00ecb95a52beb036f810a859e7f72b101636621faae11811ada"
+}

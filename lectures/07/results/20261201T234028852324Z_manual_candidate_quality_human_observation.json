@@ -1,0 +1,8 @@
+{
+  "kind": "human_observation",
+  "label": "manual_candidate_quality",
+  "recorded_at_utc": "2026-12-01T23:40:28.852298+00:00",
+  "result": "失敗",
+  "observation": "Green v2の品質基準未達を受け、最大出力512トークンを維持し、temperatureを0.7から0.1へ変更したv3を発行した。liveはBlue v1の100%に維持し、v3を直接5回呼び出した。全5件がエラーなし、終了理由end_turnだったが、鬼退治の結末の欠落や、桃のように丸いため桃太郎と名付けられたという誤りが確認された。temperatureの調整だけでは回答品質を保証できないため、v3についても利用者への切替を見送る。",
+  "source": "user_entered_observation_not_automated_verification"
+}

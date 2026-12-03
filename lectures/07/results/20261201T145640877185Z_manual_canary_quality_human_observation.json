@@ -1,0 +1,8 @@
+{
+  "kind": "human_observation",
+  "label": "manual_canary_quality",
+  "recorded_at_utc": "2026-12-01T14:56:40.877164+00:00",
+  "result": "失敗",
+  "observation": "60回のカナリア観測でエラー・出力打切りは0件だった。初回はGreenのウォーム観測数が不足したため判定を保留し、追加観測で数値基準を達成した。しかし、Greenの7回答を確認すると、卵から桃太郎が生まれる、さらわれた里の桜を救出する、おじいさんとおばあさんが桃を産むなどの誤りが確認された。自動判定はpassだったが、回答品質の基準を満たさないため全面切替を見送り、Blueへ切り戻すことを判断した。",
+  "source": "user_entered_observation_not_automated_verification"
+}

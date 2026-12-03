@@ -1,0 +1,17 @@
+{
+  "kind": "plan",
+  "label": "implementation_256",
+  "recorded_at_utc": "2026-12-01T12:44:30.432072+00:00",
+  "summary": "Plan: 0 to add, 1 to change, 0 to destroy.",
+  "changes": [
+    {
+      "address": "aws_lambda_function.chat",
+      "actions": [
+        "update"
+      ]
+    }
+  ],
+  "plan_sha256": "0a2883727e90164388e421d5376d74b101d58ab9d041e3d70bc3b00cb89d34c2",
+  "lambda_block": "  # aws_lambda_function.chat will be updated in-place\n  ~ resource \"aws_lambda_function\" \"chat\" {\n        id                             = \"simplechat-chat\"\n      ~ last_modified                  = \"2026-12-01T11:40:04.802+0000\" -> (known after apply)\n      ~ source_code_hash               = \"brxEawySDbKyPxuBaYHMWxOTTst568fAsfmeVyulcu0=\" -> \"iTEJxSs+I567gbeCpLd60lchGRDdG6Dcoq9IPo91f5k=\"\n        tags                           = {}\n        # (30 unchanged attributes hidden)\n\n        # (4 unchanged blocks hidden)\n    }\n\nPlan: 0 to add, 1 to change, 0 to destroy.",
+  "account_and_student_role_verified": true
+}

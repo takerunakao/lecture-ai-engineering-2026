@@ -1,0 +1,9 @@
+{
+  "kind": "apply",
+  "label": "manual_green_01",
+  "recorded_at_utc": "2026-12-01T14:39:13.631162+00:00",
+  "status": "completed",
+  "summary": "Apply complete! Resources: 0 added, 2 changed, 0 destroyed.",
+  "apply_wall_seconds": 24.222,
+  "plan_sha256": "60cf8cabbcc185f446bde1956ea743b2cfaef52d5fbd491ab4f52fb5829ef37c"
+}

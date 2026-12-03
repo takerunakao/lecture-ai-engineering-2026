@@ -1,0 +1,17 @@
+{
+  "kind": "plan",
+  "label": "manual_candidate_01",
+  "recorded_at_utc": "2026-12-01T23:30:31.270132+00:00",
+  "summary": "Plan: 0 to add, 1 to change, 0 to destroy.",
+  "changes": [
+    {
+      "address": "aws_lambda_function.chat",
+      "actions": [
+        "update"
+      ]
+    }
+  ],
+  "plan_sha256": "723b53fc425a6d226cd69ce66ea2c4c76e5dda90fa561ab96dfe96136f31cffb",
+  "lambda_block": "  # aws_lambda_function.chat will be updated in-place\n  ~ resource \"aws_lambda_function\" \"chat\" {\n        id                             = \"simplechat-chat\"\n      ~ last_modified                  = \"2026-12-01T14:38:58.000+0000\" -> (known after apply)\n      ~ qualified_arn                  = \"arn:aws:lambda:us-east-1:<ACCOUNT_ID>:function:simplechat-chat:2\" -> (known after apply)\n      ~ qualified_invoke_arn           = \"arn:aws:apigateway:us-east-1:lambda:path/2015-03-31/functions/arn:aws:lambda:us-east-1:<ACCOUNT_ID>:function:simplechat-chat:2/invocations\" -> (known after apply)\n      ~ source_code_hash               = \"iTEJxSs+I567gbeCpLd60lchGRDdG6Dcoq9IPo91f5k=\" -> \"5n1CwH3BicODp4E2SWxkkUlhJnroS1RaYwkXkGKF/PU=\"\n        tags                           = {}\n      ~ version                        = \"2\" -> (known after apply)\n        # (27 unchanged attributes hidden)\n\n        # (4 unchanged blocks hidden)\n    }\n\nPlan: 0 to add, 1 to change, 0 to destroy.\n\nChanges to Outputs:\n  ~ chat_lambda_latest_version = \"2\" -> (known after apply)",
+  "account_and_student_role_verified": true
+}

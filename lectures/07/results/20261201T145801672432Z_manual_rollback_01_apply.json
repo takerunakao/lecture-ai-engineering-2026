@@ -1,0 +1,9 @@
+{
+  "kind": "apply",
+  "label": "manual_rollback_01",
+  "recorded_at_utc": "2026-12-01T14:58:01.672420+00:00",
+  "status": "completed",
+  "summary": "Apply complete! Resources: 0 added, 1 changed, 0 destroyed.",
+  "apply_wall_seconds": 11.457,
+  "plan_sha256": "3ab2f11dd03ead2a5562dd49f85e04f219eebbfe9e214cac1f2e986681cae40b"
+}

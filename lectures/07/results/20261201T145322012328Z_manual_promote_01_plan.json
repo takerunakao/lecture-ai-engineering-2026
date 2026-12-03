@@ -1,0 +1,17 @@
+{
+  "kind": "plan",
+  "label": "manual_promote_01",
+  "recorded_at_utc": "2026-12-01T14:53:22.010979+00:00",
+  "summary": "Plan: 0 to add, 1 to change, 0 to destroy.",
+  "changes": [
+    {
+      "address": "aws_lambda_alias.live",
+      "actions": [
+        "update"
+      ]
+    }
+  ],
+  "plan_sha256": "6f42e1dca538e8ea122f7f343ff3a48d7df7157bcb37fd05d4144551a2938de9",
+  "lambda_block": "",
+  "account_and_student_role_verified": true
+}

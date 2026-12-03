@@ -1,0 +1,9 @@
+{
+  "kind": "apply",
+  "label": "manual_alias_01",
+  "recorded_at_utc": "2026-12-01T14:21:36.326879+00:00",
+  "status": "completed",
+  "summary": "Apply complete! Resources: 3 added, 3 changed, 2 destroyed.",
+  "apply_wall_seconds": 24.306,
+  "plan_sha256": "9af172664371e1c41eb37919b716a71ef1ec2072820e0553564f11fc01c707c3"
+}

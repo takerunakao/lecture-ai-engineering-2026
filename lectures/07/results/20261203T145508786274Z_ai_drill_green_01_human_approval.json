@@ -1,0 +1,9 @@
+{
+  "kind": "human_approval",
+  "label": "ai_drill_green_01",
+  "recorded_at_utc": "2026-12-03T14:55:08.784862+00:00",
+  "plan_sha256": "3818a7f99de25bdfef379ba09aeb8cc2ac9fd9726878548e5ef8cf1d59325c0b",
+  "decision": "approve",
+  "scope": "isolated_day7_drill_canary_apply_only",
+  "human_entered_confirmation": true
+}

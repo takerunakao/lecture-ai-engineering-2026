@@ -1,0 +1,9 @@
+{
+  "kind": "apply",
+  "label": "manual_candidate_01",
+  "recorded_at_utc": "2026-12-01T23:34:49.087336+00:00",
+  "status": "completed",
+  "summary": "Apply complete! Resources: 0 added, 1 changed, 0 destroyed.",
+  "apply_wall_seconds": 25.8,
+  "plan_sha256": "723b53fc425a6d226cd69ce66ea2c4c76e5dda90fa561ab96dfe96136f31cffb"
+}

@@ -1,0 +1,8 @@
+{
+  "kind": "human_observation",
+  "label": "gemini_findings",
+  "recorded_at_utc": "2026-12-01T13:56:56.887580+00:00",
+  "result": "成功",
+  "observation": "BedrockとGeminiでは認証方式、リクエスト形式、roleの表現、出力設定、トークン使用量の取得方法が異なる。StudentロールによるSecrets Managerの読み取りが拒否されたため、最小リクエストではAPIキーを非表示入力する方式へ修正した。アプリ側はLambda専用のIAMポリシーを追加し、Geminiへの接続に成功した。3回の計測ではエラー・出力打切りともに0件だった。ウォーム時の処理時間中央値はNova Liteの1206.575msに対しGeminiは962.56msだったが、コールド時はGeminiの方が長かった。少数の試行であるため、一般的な性能差は断定しない。",
+  "source": "user_entered_observation_not_automated_verification"
+}

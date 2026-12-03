@@ -1,0 +1,8 @@
+{
+  "kind": "human_observation",
+  "label": "basic_browser",
+  "recorded_at_utc": "2026-12-01T12:34:45.988454+00:00",
+  "result": "成功",
+  "observation": "ChromeでWebアプリを開き、Cognitoによるログイン、質問への日本語回答、会話のクリアを確認した。桃太郎の要約では3文の回答が得られたが、一人で鬼ヶ島へ乗り込んだという説明と、犬・猿・雉を連れて向かったという説明が混在していた。アプリの動作成功とLLMの回答品質は分けて評価する必要があると考えた。",
+  "source": "user_entered_observation_not_automated_verification"
+}

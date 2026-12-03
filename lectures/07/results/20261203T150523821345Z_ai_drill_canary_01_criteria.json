@@ -1,0 +1,13 @@
+{
+  "kind": "criteria",
+  "label": "ai_drill_canary_01",
+  "recorded_at_utc": "2026-12-03T15:05:23.821114+00:00",
+  "errors_allowed": 0,
+  "minimum_successful_warm_per_version": 3,
+  "maximum_green_blue_warm_median_ratio": 2,
+  "noncomplete_output_allowed": 0,
+  "unknown_stop_reason_acceptable": false,
+  "quality": "桃太郎を日本語で3行に要約し、各行と最後の文が完結し、主要な内容に明らかな誤りがないこと。",
+  "human_approval_required": true,
+  "scope": "day7-drill only; live is not invoked"
+}

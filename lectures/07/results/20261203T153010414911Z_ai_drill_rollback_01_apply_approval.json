@@ -1,0 +1,17 @@
+{
+  "kind": "apply_approval",
+  "label": "ai_drill_rollback_01",
+  "recorded_at_utc": "2026-12-03T15:30:10.414296+00:00",
+  "decision": "approve_rollback_apply",
+  "scope": "saved_day7_drill_rollback_plan_only",
+  "plan_sha256": "eb051da0f0bb6e03cb06011387e49b43e69f64505926c2dc45f7fdcd746e2e9f",
+  "probe_sha256": "04cdd24d41450762b02f1d68c146c7b4f2864f657c46d03514290146800ab479",
+  "human_entered_confirmation": true,
+  "target": "aws_lambda_alias.day7_drill",
+  "blue": "1",
+  "green": "4",
+  "live_must_remain": "1",
+  "live_before_sha256": "37d22f26e35202389e28c47131d29c8dfd41b8f790df91ef9a2e9d5eeda73f90",
+  "drill_before_sha256": "49989ce7111a784ec7da9b96bda2f626ffc252adf049964850dd868e02a30a0e",
+  "model_invocations_authorized": 0
+}

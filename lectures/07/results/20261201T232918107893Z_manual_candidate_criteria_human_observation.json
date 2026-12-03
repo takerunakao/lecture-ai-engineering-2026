@@ -1,0 +1,8 @@
+{
+  "kind": "human_observation",
+  "label": "manual_candidate_criteria",
+  "recorded_at_utc": "2026-12-01T23:29:18.107862+00:00",
+  "result": "成功",
+  "observation": "Green v2は数値基準を満たしたものの回答品質が未達だったため、全面切替を見送った。次の候補ではBlue v1を基準にtemperatureのみ0.7から0.1へ変更する。最初はliveをBlue v1の100%に維持し、新版を直接5回呼び出して、エラー・出力打切り・回答内容・指示への適合を確認する。品質上の重大な問題がなければカナリア観測へ進む。既存の判断基準と不採用の記録は保持する。",
+  "source": "user_entered_observation_not_automated_verification"
+}

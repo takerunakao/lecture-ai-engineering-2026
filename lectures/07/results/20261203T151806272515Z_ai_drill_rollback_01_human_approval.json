@@ -1,0 +1,15 @@
+{
+  "kind": "human_approval",
+  "label": "ai_drill_rollback_01",
+  "recorded_at_utc": "2026-12-03T15:18:06.271156+00:00",
+  "decision": "rollback_to_blue",
+  "scope": "prepare_day7_drill_rollback_plan_only",
+  "probe_file": "20261203T150523824585Z_ai_drill_canary_01_probe.json",
+  "probe_sha256": "04cdd24d41450762b02f1d68c146c7b4f2864f657c46d03514290146800ab479",
+  "human_entered_confirmation": true,
+  "blue": "1",
+  "green": "4",
+  "live_must_remain": "1",
+  "apply_authorized": false,
+  "reason": "Green 3/3 max_tokens at 16 tokens; warm count 2 < 3; no further sampling needed to reject; Blue content accuracy not established."
+}

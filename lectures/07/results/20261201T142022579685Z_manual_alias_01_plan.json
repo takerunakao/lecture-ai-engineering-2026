@@ -1,0 +1,49 @@
+{
+  "kind": "plan",
+  "label": "manual_alias_01",
+  "recorded_at_utc": "2026-12-01T14:20:22.578979+00:00",
+  "summary": "Plan: 3 to add, 3 to change, 2 to destroy.",
+  "changes": [
+    {
+      "address": "aws_api_gateway_deployment.chatbot",
+      "actions": [
+        "create",
+        "delete"
+      ]
+    },
+    {
+      "address": "aws_api_gateway_integration.chat_post",
+      "actions": [
+        "update"
+      ]
+    },
+    {
+      "address": "aws_api_gateway_stage.prod",
+      "actions": [
+        "update"
+      ]
+    },
+    {
+      "address": "aws_lambda_alias.live",
+      "actions": [
+        "create"
+      ]
+    },
+    {
+      "address": "aws_lambda_function.chat",
+      "actions": [
+        "update"
+      ]
+    },
+    {
+      "address": "aws_lambda_permission.api_gateway",
+      "actions": [
+        "delete",
+        "create"
+      ]
+    }
+  ],
+  "plan_sha256": "9af172664371e1c41eb37919b716a71ef1ec2072820e0553564f11fc01c707c3",
+  "lambda_block": "  # aws_lambda_function.chat will be updated in-place\n  ~ resource \"aws_lambda_function\" \"chat\" {\n        id                             = \"simplechat-chat\"\n      ~ publish                        = false -> true\n      ~ qualified_arn                  = \"arn:aws:lambda:us-east-1:<ACCOUNT_ID>:function:simplechat-chat:$LATEST\" -> (known after apply)\n      ~ qualified_invoke_arn           = \"arn:aws:apigateway:us-east-1:lambda:path/2015-03-31/functions/arn:aws:lambda:us-east-1:<ACCOUNT_ID>:function:simplechat-chat:$LATEST/invocations\" -> (known after apply)\n        tags                           = {}\n      ~ version                        = \"$LATEST\" -> (known after apply)\n        # (28 unchanged attributes hidden)\n\n        # (4 unchanged blocks hidden)\n    }\n\n  # aws_lambda_permission.api_gateway must be replaced\n-/+ resource \"aws_lambda_permission\" \"api_gateway\" {\n      ~ id                  = \"AllowAPIGatewayInvoke\" -> (known after apply)\n      + qualifier           = \"live\" # forces replacement\n      + statement_id_prefix = (known after apply)\n        # (6 unchanged attributes hidden)\n    }\n\nPlan: 3 to add, 3 to change, 2 to destroy.\n\nChanges to Outputs:\n  + chat_lambda_latest_version = (known after apply)\n  + chat_lambda_live_version   = (known after apply)",
+  "account_and_student_role_verified": true
+}

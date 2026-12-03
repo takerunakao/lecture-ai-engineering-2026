@@ -1,0 +1,8 @@
+{
+  "kind": "human_observation",
+  "label": "manual_alias_browser",
+  "recorded_at_utc": "2026-12-01T14:37:09.486866+00:00",
+  "result": "成功",
+  "observation": "liveエイリアス導入後もブラウザーから正常に回答を取得できた。一方、桃太郎の要約では、おじいさんとおばあさんが桃を産んだという説明や、雉の代わりに狐が登場する誤りが確認された。鬼退治の結末まで回答されたものの、システムの正常動作とLLMの回答品質は別々に評価する必要がある。カナリアデプロイでは、応答時間やエラー件数だけでなく、回答内容の正確性も確認する。",
+  "source": "user_entered_observation_not_automated_verification"
+}

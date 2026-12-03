@@ -1,0 +1,9 @@
+{
+  "kind": "apply",
+  "label": "ai_drill_green_01",
+  "recorded_at_utc": "2026-12-03T14:57:33.634685+00:00",
+  "status": "completed",
+  "summary": "Apply complete! Resources: 0 added, 2 changed, 0 destroyed.",
+  "apply_wall_seconds": 20.828,
+  "plan_sha256": "3818a7f99de25bdfef379ba09aeb8cc2ac9fd9726878548e5ef8cf1d59325c0b"
+}

@@ -1,0 +1,10 @@
+{
+  "kind": "plan",
+  "label": "manual_rollback_check_01",
+  "recorded_at_utc": "2026-12-01T15:00:08.739335+00:00",
+  "summary": "No changes.",
+  "changes": [],
+  "plan_sha256": "ae7f7885f5a2731a0023e28d35a6ad67996b7356dd1320081997bc02b80dc689",
+  "lambda_block": "",
+  "account_and_student_role_verified": true
+}
