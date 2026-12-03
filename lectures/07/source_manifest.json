@@ -1,0 +1,399 @@
+{
+  "retrieved_on_jst": "2026-12-01",
+  "branches": {
+    "upstream": {
+      "sha": "99750187aece75d2a3625a4eec77b657db54a0bd",
+      "tree": "ed36d3cd65ddaaf260455f3fd1b73a68f5f7e890",
+      "date": "2026-11-30T13:56:57Z",
+      "message": "Merge pull request #884 from ysit21/lec08-prep3\n\nLec08 prep3"
+    },
+    "fork": {
+      "sha": "1f3b24cef0f81843b028cb52b8e03db357876c0b",
+      "tree": "7bd84da5d7c29ca12f666e5d06410a2a168247e4",
+      "date": "2026-11-23T14:37:30Z",
+      "message": "Merge pull request #7 from takerunakao/lec06\n\nDay6発展課題：VS CodeのMCP設定と講座設定を比較"
+    }
+  },
+  "observations": {
+    "fork_day6_merged": true,
+    "fork_day7_absent": true,
+    "fork_simplechat_absent": true,
+    "fork_lec07_branch_present": false,
+    "codespaces_backup_branches_have_day7_files": false
+  },
+  "files": [
+    {
+      "repo": "matsuolab/lecture-ai-engineering-2026",
+      "label": "upstream",
+      "path": "simplechat/README.md",
+      "ref": "99750187aece75d2a3625a4eec77b657db54a0bd",
+      "sha": "3f2addcf444e108688b4dd39da867f9793488c43",
+      "url": "https://github.com/matsuolab/lecture-ai-engineering-2026/blob/99750187aece75d2a3625a4eec77b657db54a0bd/simplechat/README.md",
+      "sha256": "1eb4a696c5f50f3640ef3bebdf485397d58b072fb7a1e4afc8a8ba1b9967693a",
+      "bytes": 10257,
+      "git_mode": "100644"
+    },
+    {
+      "repo": "matsuolab/lecture-ai-engineering-2026",
+      "label": "upstream",
+      "path": "simplechat/lambda/index.py",
+      "ref": "99750187aece75d2a3625a4eec77b657db54a0bd",
+      "sha": "c8cc79a42e424668aaacbc6840290c655a28d41b",
+      "url": "https://github.com/matsuolab/lecture-ai-engineering-2026/blob/99750187aece75d2a3625a4eec77b657db54a0bd/simplechat/lambda/index.py",
+      "sha256": "4f136b2f11669e35e796bb2c78679ea79c6af430e695d7358d8303a24ca029b7",
+      "bytes": 10452,
+      "git_mode": "100644"
+    },
+    {
+      "repo": "matsuolab/lecture-ai-engineering-2026",
+      "label": "upstream",
+      "path": "simplechat/terraform/lambda.tf",
+      "ref": "99750187aece75d2a3625a4eec77b657db54a0bd",
+      "sha": "3d4e8a9fb9f170729f4219866c81812b46e353a2",
+      "url": "https://github.com/matsuolab/lecture-ai-engineering-2026/blob/99750187aece75d2a3625a4eec77b657db54a0bd/simplechat/terraform/lambda.tf",
+      "sha256": "67a38b0cfffd094136ae3483ce31be03576e28c10475ecfe8e69af4ba45aee55",
+      "bytes": 2990,
+      "git_mode": "100644"
+    },
+    {
+      "repo": "matsuolab/lecture-ai-engineering-2026",
+      "label": "upstream",
+      "path": "simplechat/terraform/variables.tf",
+      "ref": "99750187aece75d2a3625a4eec77b657db54a0bd",
+      "sha": "5ec57158ee29f6ed9a56defb8646c7f2990a94a4",
+      "url": "https://github.com/matsuolab/lecture-ai-engineering-2026/blob/99750187aece75d2a3625a4eec77b657db54a0bd/simplechat/terraform/variables.tf",
+      "sha256": "848e46fd4035e8b0bd003546f43edc964df8e4f2e85d4538d0d95758b4de72db",
+      "bytes": 2874,
+      "git_mode": "100644"
+    },
+    {
+      "repo": "matsuolab/lecture-ai-engineering-2026",
+      "label": "upstream",
+      "path": "simplechat/terraform/outputs.tf",
+      "ref": "99750187aece75d2a3625a4eec77b657db54a0bd",
+      "sha": "86a0ff0076c2f489098b1945d13fd2d5141178e5",
+      "url": "https://github.com/matsuolab/lecture-ai-engineering-2026/blob/99750187aece75d2a3625a4eec77b657db54a0bd/simplechat/terraform/outputs.tf",
+      "sha256": "372cc9c3c9599797e2697d0824ae83111fbf9841fd8152e05a0b04468481eea0",
+      "bytes": 1701,
+      "git_mode": "100644"
+    },
+    {
+      "repo": "matsuolab/lecture-ai-engineering-2026",
+      "label": "upstream",
+      "path": "simplechat/terraform/terraform.tfvars.example",
+      "ref": "99750187aece75d2a3625a4eec77b657db54a0bd",
+      "sha": "0aeeb3b8eed50f10b6012437922de0c9d92f3f69",
+      "url": "https://github.com/matsuolab/lecture-ai-engineering-2026/blob/99750187aece75d2a3625a4eec77b657db54a0bd/simplechat/terraform/terraform.tfvars.example",
+      "sha256": "7d84f0c3d4e497344a7f22f8d1dff3e4a42ca3615889945f48d42053815084e8",
+      "bytes": 1119,
+      "git_mode": "100644"
+    },
+    {
+      "repo": "matsuolab/lecture-ai-engineering-2026",
+      "label": "upstream",
+      "path": "simplechat/terraform/api_gateway.tf",
+      "ref": "99750187aece75d2a3625a4eec77b657db54a0bd",
+      "sha": "b0a26502746a3310817428aaaf266337a02a471b",
+      "url": "https://github.com/matsuolab/lecture-ai-engineering-2026/blob/99750187aece75d2a3625a4eec77b657db54a0bd/simplechat/terraform/api_gateway.tf",
+      "sha256": "2228a0952d8080ac82c4ca34928b5cd40ef50bf24b75da6138c59bf30ab063f0",
+      "bytes": 6703,
+      "git_mode": "100644"
+    },
+    {
+      "repo": "matsuolab/lecture-ai-engineering-2026",
+      "label": "upstream",
+      "path": "simplechat/terraform/providers.tf",
+      "ref": "99750187aece75d2a3625a4eec77b657db54a0bd",
+      "sha": "8d9cbad55c6f3cae8f4f4e7a7d1b60fc1da18238",
+      "url": "https://github.com/matsuolab/lecture-ai-engineering-2026/blob/99750187aece75d2a3625a4eec77b657db54a0bd/simplechat/terraform/providers.tf",
+      "sha256": "da835bac6db4b6a6e9603131baf3fdacb0e3018ec79045077bd760b96be18321",
+      "bytes": 717,
+      "git_mode": "100644"
+    },
+    {
+      "repo": "matsuolab/lecture-ai-engineering-2026",
+      "label": "upstream",
+      "path": "simplechat/terraform/versions.tf",
+      "ref": "99750187aece75d2a3625a4eec77b657db54a0bd",
+      "sha": "25f918f9f04eb383657972af4e55b1c9f337535e",
+      "url": "https://github.com/matsuolab/lecture-ai-engineering-2026/blob/99750187aece75d2a3625a4eec77b657db54a0bd/simplechat/terraform/versions.tf",
+      "sha256": "cc47060efd6dbb6f7108f0144bcdbefe9efb77fe737cab3d27d46d1319818396",
+      "bytes": 970,
+      "git_mode": "100644"
+    },
+    {
+      "repo": "matsuolab/lecture-ai-engineering-2026",
+      "label": "upstream",
+      "path": ".devcontainer/devcontainer.json",
+      "ref": "99750187aece75d2a3625a4eec77b657db54a0bd",
+      "sha": "6a098baa8f7238b832622c9fe743c6bbd3c73f75",
+      "url": "https://github.com/matsuolab/lecture-ai-engineering-2026/blob/99750187aece75d2a3625a4eec77b657db54a0bd/.devcontainer/devcontainer.json",
+      "sha256": "661465f9325af5b3be901e04c4948183e0cca1034a4f72249b31c20a6c9e6899",
+      "bytes": 1350,
+      "git_mode": "100644"
+    },
+    {
+      "repo": "matsuolab/lecture-ai-engineering-2026",
+      "label": "upstream",
+      "path": ".gitignore",
+      "ref": "99750187aece75d2a3625a4eec77b657db54a0bd",
+      "sha": "f8ff79bd858268f91afaf3b1491e0f36283b4aea",
+      "url": "https://github.com/matsuolab/lecture-ai-engineering-2026/blob/99750187aece75d2a3625a4eec77b657db54a0bd/.gitignore",
+      "sha256": "832f36f64cfe4c3cf5b6134b04ae55e017db5ee94833d5f55cd20fc106a8c2df",
+      "bytes": 514,
+      "git_mode": "100644"
+    },
+    {
+      "repo": "matsuolab/lecture-ai-engineering-2026",
+      "label": "upstream",
+      "path": "simplechat/.gitignore",
+      "ref": "99750187aece75d2a3625a4eec77b657db54a0bd",
+      "sha": "f2749998e6e78b54aefe854fd52fc7a197f88bca",
+      "url": "https://github.com/matsuolab/lecture-ai-engineering-2026/blob/99750187aece75d2a3625a4eec77b657db54a0bd/simplechat/.gitignore",
+      "sha256": "b5d228be2ec0011eec77442e9036f1ba8f43db603814eca7ed21fb22f442c47e",
+      "bytes": 812,
+      "git_mode": "100644"
+    },
+    {
+      "repo": "matsuolab/lecture-ai-engineering-2026",
+      "label": "upstream",
+      "path": "simplechat/frontend/index.html",
+      "ref": "99750187aece75d2a3625a4eec77b657db54a0bd",
+      "sha": "b29370e542fa94e8ce08df49cfe841e09de8c272",
+      "url": "https://github.com/matsuolab/lecture-ai-engineering-2026/blob/99750187aece75d2a3625a4eec77b657db54a0bd/simplechat/frontend/index.html",
+      "sha256": "0ccd64229e43f16bb0fef34dd912a3055adf4434295c58797d1dd3f7e94aa061",
+      "bytes": 743,
+      "git_mode": "100644"
+    },
+    {
+      "repo": "matsuolab/lecture-ai-engineering-2026",
+      "label": "upstream",
+      "path": "simplechat/frontend/package-lock.json",
+      "ref": "99750187aece75d2a3625a4eec77b657db54a0bd",
+      "sha": "eb5612915ff0a77146efe2bdbd7a6c7c0ca10ecb",
+      "url": "https://github.com/matsuolab/lecture-ai-engineering-2026/blob/99750187aece75d2a3625a4eec77b657db54a0bd/simplechat/frontend/package-lock.json",
+      "sha256": "c1d3082a338bd075f01cbc096ad6276565c476aea79fe5d44a434c74f816e564",
+      "bytes": 128217,
+      "git_mode": "100644"
+    },
+    {
+      "repo": "matsuolab/lecture-ai-engineering-2026",
+      "label": "upstream",
+      "path": "simplechat/frontend/package.json",
+      "ref": "99750187aece75d2a3625a4eec77b657db54a0bd",
+      "sha": "ac871ff9277b3c96d51ff1eb437f886817c66cc3",
+      "url": "https://github.com/matsuolab/lecture-ai-engineering-2026/blob/99750187aece75d2a3625a4eec77b657db54a0bd/simplechat/frontend/package.json",
+      "sha256": "896a7d46e927461f1839bed8e019e9e64ae2a3609134a8d2b988dc127edd09e2",
+      "bytes": 511,
+      "git_mode": "100644"
+    },
+    {
+      "repo": "matsuolab/lecture-ai-engineering-2026",
+      "label": "upstream",
+      "path": "simplechat/frontend/src/App.css",
+      "ref": "99750187aece75d2a3625a4eec77b657db54a0bd",
+      "sha": "800e0783d9fcb3464b13426b11f79d80ccc6542a",
+      "url": "https://github.com/matsuolab/lecture-ai-engineering-2026/blob/99750187aece75d2a3625a4eec77b657db54a0bd/simplechat/frontend/src/App.css",
+      "sha256": "1220cf4a1a61991510210b734b26eb45a2458b6129c6330520fb91ab09287036",
+      "bytes": 7070,
+      "git_mode": "100644"
+    },
+    {
+      "repo": "matsuolab/lecture-ai-engineering-2026",
+      "label": "upstream",
+      "path": "simplechat/frontend/src/App.jsx",
+      "ref": "99750187aece75d2a3625a4eec77b657db54a0bd",
+      "sha": "76d27e405f68d327f93d0a53be517ab0c196958f",
+      "url": "https://github.com/matsuolab/lecture-ai-engineering-2026/blob/99750187aece75d2a3625a4eec77b657db54a0bd/simplechat/frontend/src/App.jsx",
+      "sha256": "38ad48cbe42b86e4a783d3979c48688cc979dfec4cf1db00d3752e33622423a8",
+      "bytes": 6093,
+      "git_mode": "100644"
+    },
+    {
+      "repo": "matsuolab/lecture-ai-engineering-2026",
+      "label": "upstream",
+      "path": "simplechat/frontend/src/index.css",
+      "ref": "99750187aece75d2a3625a4eec77b657db54a0bd",
+      "sha": "df21cfc2e24ed1146c51bea56976d10a92dda71a",
+      "url": "https://github.com/matsuolab/lecture-ai-engineering-2026/blob/99750187aece75d2a3625a4eec77b657db54a0bd/simplechat/frontend/src/index.css",
+      "sha256": "87dda000456ddc48139250a537ba06478559931802acf49075f55d793d29dac1",
+      "bytes": 865,
+      "git_mode": "100644"
+    },
+    {
+      "repo": "matsuolab/lecture-ai-engineering-2026",
+      "label": "upstream",
+      "path": "simplechat/frontend/src/index.jsx",
+      "ref": "99750187aece75d2a3625a4eec77b657db54a0bd",
+      "sha": "1675893a7c62e5e1d3d56ab91c8e4dd03a3ab94a",
+      "url": "https://github.com/matsuolab/lecture-ai-engineering-2026/blob/99750187aece75d2a3625a4eec77b657db54a0bd/simplechat/frontend/src/index.jsx",
+      "sha256": "af166d0abc720277e3c68707ef1aa9d17ba028fa578af9aabb7b40568afa0181",
+      "bytes": 253,
+      "git_mode": "100644"
+    },
+    {
+      "repo": "matsuolab/lecture-ai-engineering-2026",
+      "label": "upstream",
+      "path": "simplechat/frontend/vite.config.js",
+      "ref": "99750187aece75d2a3625a4eec77b657db54a0bd",
+      "sha": "7519617901c0531b6d8435e7c78fbf61a99a285a",
+      "url": "https://github.com/matsuolab/lecture-ai-engineering-2026/blob/99750187aece75d2a3625a4eec77b657db54a0bd/simplechat/frontend/vite.config.js",
+      "sha256": "c4b7f65917b568c00f1eae6a174b037639441d29e797a4fdeca9925764452b47",
+      "bytes": 435,
+      "git_mode": "100644"
+    },
+    {
+      "repo": "matsuolab/lecture-ai-engineering-2026",
+      "label": "upstream",
+      "path": "simplechat/lambda/requirements.txt",
+      "ref": "99750187aece75d2a3625a4eec77b657db54a0bd",
+      "sha": "89d36b5c13ab7eb9a6f4f5c588342818afbce978",
+      "url": "https://github.com/matsuolab/lecture-ai-engineering-2026/blob/99750187aece75d2a3625a4eec77b657db54a0bd/simplechat/lambda/requirements.txt",
+      "sha256": "ffbdf161921a3cd69109918ca314b4abb47f57958676e442acd931f3c916d696",
+      "bytes": 30,
+      "git_mode": "100644"
+    },
+    {
+      "repo": "matsuolab/lecture-ai-engineering-2026",
+      "label": "upstream",
+      "path": "simplechat/scripts/delete-state-bucket.sh",
+      "ref": "99750187aece75d2a3625a4eec77b657db54a0bd",
+      "sha": "31dbaff105ff257b1e9b1b90ec9047a28f8c2864",
+      "url": "https://github.com/matsuolab/lecture-ai-engineering-2026/blob/99750187aece75d2a3625a4eec77b657db54a0bd/simplechat/scripts/delete-state-bucket.sh",
+      "sha256": "5ad0286b1528420694e9cae6ae01d996c3c843050c0902c678ffe1f354c54267",
+      "bytes": 2939,
+      "git_mode": "100755"
+    },
+    {
+      "repo": "matsuolab/lecture-ai-engineering-2026",
+      "label": "upstream",
+      "path": "simplechat/scripts/setup-state-bucket.sh",
+      "ref": "99750187aece75d2a3625a4eec77b657db54a0bd",
+      "sha": "88538859690c46648e5d91533d77db0096210de5",
+      "url": "https://github.com/matsuolab/lecture-ai-engineering-2026/blob/99750187aece75d2a3625a4eec77b657db54a0bd/simplechat/scripts/setup-state-bucket.sh",
+      "sha256": "e0c3196af88da0a3bf906af5755dff01a78e666ac2d0a7509c0ba58bf2c2d121",
+      "bytes": 3856,
+      "git_mode": "100755"
+    },
+    {
+      "repo": "matsuolab/lecture-ai-engineering-2026",
+      "label": "upstream",
+      "path": "simplechat/terraform/.terraform.lock.hcl",
+      "ref": "99750187aece75d2a3625a4eec77b657db54a0bd",
+      "sha": "97abe27cf7a45e670f743331643c84b990658784",
+      "url": "https://github.com/matsuolab/lecture-ai-engineering-2026/blob/99750187aece75d2a3625a4eec77b657db54a0bd/simplechat/terraform/.terraform.lock.hcl",
+      "sha256": "cac340526de31dbf9ea005bac954e9ac0b37139c096b59a83a4713c368c4829c",
+      "bytes": 3074,
+      "git_mode": "100644"
+    },
+    {
+      "repo": "matsuolab/lecture-ai-engineering-2026",
+      "label": "upstream",
+      "path": "simplechat/terraform/backend.hcl.example",
+      "ref": "99750187aece75d2a3625a4eec77b657db54a0bd",
+      "sha": "b1bd530149a8db4a382111155a9477f9b9ef4f5f",
+      "url": "https://github.com/matsuolab/lecture-ai-engineering-2026/blob/99750187aece75d2a3625a4eec77b657db54a0bd/simplechat/terraform/backend.hcl.example",
+      "sha256": "0fca099db665192ce3c5b054c6f50375ec15f2e47c6a66a3622ca97391c544cd",
+      "bytes": 433,
+      "git_mode": "100644"
+    },
+    {
+      "repo": "matsuolab/lecture-ai-engineering-2026",
+      "label": "upstream",
+      "path": "simplechat/terraform/cognito.tf",
+      "ref": "99750187aece75d2a3625a4eec77b657db54a0bd",
+      "sha": "00a83d19829c9ad897ab44bfd279663115cff2ee",
+      "url": "https://github.com/matsuolab/lecture-ai-engineering-2026/blob/99750187aece75d2a3625a4eec77b657db54a0bd/simplechat/terraform/cognito.tf",
+      "sha256": "a543ce900de5f7f26026df1d71ac3b72f33a0cf5797ca52861ec2985300e67f2",
+      "bytes": 4029,
+      "git_mode": "100644"
+    },
+    {
+      "repo": "matsuolab/lecture-ai-engineering-2026",
+      "label": "upstream",
+      "path": "simplechat/terraform/frontend_hosting.tf",
+      "ref": "99750187aece75d2a3625a4eec77b657db54a0bd",
+      "sha": "1f18cf05e3e451595ff749e5aaad656d6e877c41",
+      "url": "https://github.com/matsuolab/lecture-ai-engineering-2026/blob/99750187aece75d2a3625a4eec77b657db54a0bd/simplechat/terraform/frontend_hosting.tf",
+      "sha256": "5b92336dc1248b7ca27fe9046b708458188286df427325a68b14c1666bae4d4f",
+      "bytes": 4278,
+      "git_mode": "100644"
+    },
+    {
+      "repo": "matsuolab/lecture-ai-engineering-2026",
+      "label": "upstream",
+      "path": "simplechat/terraform/frontend_upload.tf",
+      "ref": "99750187aece75d2a3625a4eec77b657db54a0bd",
+      "sha": "67e1930104c0301ca3becc7ce8ad5fcda0e18294",
+      "url": "https://github.com/matsuolab/lecture-ai-engineering-2026/blob/99750187aece75d2a3625a4eec77b657db54a0bd/simplechat/terraform/frontend_upload.tf",
+      "sha256": "2d68376f3570cf896b1a85ecb7a1808d5519c764c0a83ffeb6259f0ece6ec1c8",
+      "bytes": 2977,
+      "git_mode": "100644"
+    },
+    {
+      "repo": "matsuolab/lecture-ai-engineering-2026",
+      "label": "upstream",
+      "path": "simplechat/terraform/templates/config.js.tftpl",
+      "ref": "99750187aece75d2a3625a4eec77b657db54a0bd",
+      "sha": "92ca83bb47293909e5347a484e3db1f07cadefce",
+      "url": "https://github.com/matsuolab/lecture-ai-engineering-2026/blob/99750187aece75d2a3625a4eec77b657db54a0bd/simplechat/terraform/templates/config.js.tftpl",
+      "sha256": "5f941aaaba588290688529e43f7c34f76c8d27ecde1e189971e16d202694fd34",
+      "bytes": 166,
+      "git_mode": "100644"
+    },
+    {
+      "repo": "takerunakao/lecture-ai-engineering-2026",
+      "label": "fork",
+      "path": ".devcontainer/devcontainer.json",
+      "ref": "1f3b24cef0f81843b028cb52b8e03db357876c0b",
+      "sha": "a6d48f5d646b05c04462a3b09c143f5d3073a11e",
+      "url": "https://github.com/takerunakao/lecture-ai-engineering-2026/blob/1f3b24cef0f81843b028cb52b8e03db357876c0b/.devcontainer/devcontainer.json",
+      "sha256": "a9f5eb7f61942dfb7f95553462807964bef1edf1d7ab99fc7a21bdf488da1d52",
+      "bytes": 843,
+      "git_mode": "100644"
+    },
+    {
+      "repo": "takerunakao/lecture-ai-engineering-2026",
+      "label": "fork",
+      "path": ".gitignore",
+      "ref": "1f3b24cef0f81843b028cb52b8e03db357876c0b",
+      "sha": "136354ab5dc87e5b52a54da04def8d9f4c88fe95",
+      "url": "https://github.com/takerunakao/lecture-ai-engineering-2026/blob/1f3b24cef0f81843b028cb52b8e03db357876c0b/.gitignore",
+      "sha256": "55a9361b59377c03f3d72bc7cb7dfb0ab315a3a4d226856dd66834e8f7943e50",
+      "bytes": 350,
+      "git_mode": "100644"
+    },
+    {
+      "repo": "matsuolab/lecture-ai-engineering-2026",
+      "label": "upstream",
+      "path": "lectures/07/problem.md",
+      "ref": "99750187aece75d2a3625a4eec77b657db54a0bd",
+      "sha": "d2014b2183459c904d349bdf9e2393118c9a22ec",
+      "url": "https://github.com/matsuolab/lecture-ai-engineering-2026/blob/99750187aece75d2a3625a4eec77b657db54a0bd/lectures/07/problem.md",
+      "sha256": "bdc06ef9429482c6af21a2784f7131acdfb3a45fd56e04b78fa503ad36baa94c",
+      "bytes": 59873,
+      "git_mode": "100644"
+    },
+    {
+      "repo": "matsuolab/lecture-ai-engineering-2026",
+      "label": "upstream",
+      "path": "lectures/07/answer.md",
+      "ref": "99750187aece75d2a3625a4eec77b657db54a0bd",
+      "sha": "86ea154c74ba11dc3530235c4d4ed6b90dcdeaf5",
+      "url": "https://github.com/matsuolab/lecture-ai-engineering-2026/blob/99750187aece75d2a3625a4eec77b657db54a0bd/lectures/07/answer.md",
+      "sha256": "280b2625454b938e3c710d8c523f03aa61951d0115aa0dd6b93e858f06c5386c",
+      "bytes": 3859,
+      "git_mode": "100644"
+    }
+  ],
+  "excluded_binary": {
+    "path": "simplechat/architecture.png",
+    "git_blob_sha": "920c47cf141ae213e8bf2526c616c61ac1b08435",
+    "bytes": 197437,
+    "reason": "GitHub connector excludes binary downloads; see original repository URL."
+  },
+  "packaging_notes": [
+    "README and problem relative architecture image links point at the pinned public upstream image.",
+    "Only source code, documentation and synthetic offline tests are included; no live AWS result is claimed."
+  ]
+}

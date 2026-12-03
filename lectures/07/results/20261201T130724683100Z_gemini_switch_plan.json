@@ -1,0 +1,23 @@
+{
+  "kind": "plan",
+  "label": "gemini_switch",
+  "recorded_at_utc": "2026-12-01T13:07:24.682455+00:00",
+  "summary": "Plan: 1 to add, 1 to change, 0 to destroy.",
+  "changes": [
+    {
+      "address": "aws_iam_role_policy.chat_lambda_gemini",
+      "actions": [
+        "create"
+      ]
+    },
+    {
+      "address": "aws_lambda_function.chat",
+      "actions": [
+        "update"
+      ]
+    }
+  ],
+  "plan_sha256": "4700600e550e434ec7929fa739e888a4ecf25cdd6697812c9c8cf2b5c6bcae5f",
+  "lambda_block": "  # aws_lambda_function.chat will be updated in-place\n  ~ resource \"aws_lambda_function\" \"chat\" {\n        id                             = \"simplechat-chat\"\n      ~ last_modified                  = \"2026-12-01T12:55:40.000+0000\" -> (known after apply)\n      ~ source_code_hash               = \"brxEawySDbKyPxuBaYHMWxOTTst568fAsfmeVyulcu0=\" -> \"034gvCyo1zla0gS0JISDM7bmOrml0qjFAFiHxuw/bFI=\"\n        tags                           = {}\n        # (30 unchanged attributes hidden)\n\n      ~ environment {\n          ~ variables = {\n              + \"GEMINI_SECRET_ARN\"       = \"arn:aws:secretsmanager:us-east-1:<ACCOUNT_ID>:secret:simplechat/gemini-api-key-QfivqU\"\n              ~ \"MODEL_ID\"                = \"us.amazon.nova-lite-v1:0\" -> \"gemini-3.5-flash-lite\"\n                # (1 unchanged element hidden)\n            }\n        }\n\n        # (3 unchanged blocks hidden)\n    }\n\nPlan: 1 to add, 1 to change, 0 to destroy.\n\nChanges to Outputs:\n  ~ model_id                   = \"us.amazon.nova-lite-v1:0\" -> \"gemini-3.5-flash-lite\"",
+  "account_and_student_role_verified": true
+}

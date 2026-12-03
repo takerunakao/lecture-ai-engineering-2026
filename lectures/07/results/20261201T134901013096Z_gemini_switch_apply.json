@@ -1,0 +1,9 @@
+{
+  "kind": "apply",
+  "label": "gemini_switch",
+  "recorded_at_utc": "2026-12-01T13:49:01.013086+00:00",
+  "status": "completed",
+  "summary": "Apply complete! Resources: 1 added, 1 changed, 0 destroyed.",
+  "apply_wall_seconds": 25.323,
+  "plan_sha256": "4700600e550e434ec7929fa739e888a4ecf25cdd6697812c9c8cf2b5c6bcae5f"
+}

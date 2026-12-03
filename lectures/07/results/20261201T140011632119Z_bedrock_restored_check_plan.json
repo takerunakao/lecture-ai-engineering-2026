@@ -1,0 +1,10 @@
+{
+  "kind": "plan",
+  "label": "bedrock_restored_check",
+  "recorded_at_utc": "2026-12-01T14:00:11.631402+00:00",
+  "summary": "No changes.",
+  "changes": [],
+  "plan_sha256": "e09575f4189050128b7c7a066ea6ba1e1cf81958a05e8425655a4ca7e0ec2ccb",
+  "lambda_block": "",
+  "account_and_student_role_verified": true
+}

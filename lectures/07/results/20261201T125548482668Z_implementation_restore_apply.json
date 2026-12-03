@@ -1,0 +1,9 @@
+{
+  "kind": "apply",
+  "label": "implementation_restore",
+  "recorded_at_utc": "2026-12-01T12:55:48.482657+00:00",
+  "status": "completed",
+  "summary": "Apply complete! Resources: 0 added, 1 changed, 0 destroyed.",
+  "apply_wall_seconds": 18.919,
+  "plan_sha256": "e6e5561238476ef9302a667122b72f93751dc180d1aeaba83a48170bbdd7c360"
+}

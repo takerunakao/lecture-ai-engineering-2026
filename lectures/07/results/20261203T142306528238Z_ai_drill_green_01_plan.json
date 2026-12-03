@@ -1,0 +1,23 @@
+{
+  "kind": "plan",
+  "label": "ai_drill_green_01",
+  "recorded_at_utc": "2026-12-03T14:23:06.528226+00:00",
+  "summary": "Plan: 0 to add, 2 to change, 0 to destroy.",
+  "changes": [
+    {
+      "address": "aws_lambda_alias.day7_drill",
+      "actions": [
+        "update"
+      ]
+    },
+    {
+      "address": "aws_lambda_function.chat",
+      "actions": [
+        "update"
+      ]
+    }
+  ],
+  "plan_sha256": "3818a7f99de25bdfef379ba09aeb8cc2ac9fd9726878548e5ef8cf1d59325c0b",
+  "lambda_block": "  # aws_lambda_function.chat will be updated in-place\n  ~ resource \"aws_lambda_function\" \"chat\" {\n        id                             = \"simplechat-chat\"\n      ~ last_modified                  = \"2026-12-01T23:34:34.000+0000\" -> (known after apply)\n      ~ qualified_arn                  = \"arn:aws:lambda:us-east-1:<ACCOUNT_ID>:function:simplechat-chat:3\" -> (known after apply)\n      ~ qualified_invoke_arn           = \"arn:aws:apigateway:us-east-1:lambda:path/2015-03-31/functions/arn:aws:lambda:us-east-1:<ACCOUNT_ID>:function:simplechat-chat:3/invocations\" -> (known after apply)\n      ~ source_code_hash               = \"5n1CwH3BicODp4E2SWxkkUlhJnroS1RaYwkXkGKF/PU=\" -> \"virzddo5bRixi07h6+NH2EoYHTcRriJ6XOfHnjIX7KI=\"\n        tags                           = {}\n      ~ version                        = \"3\" -> (known after apply)\n        # (27 unchanged attributes hidden)\n\n        # (4 unchanged blocks hidden)\n    }\n\nPlan: 0 to add, 2 to change, 0 to destroy.\n\nChanges to Outputs:\n  ~ chat_lambda_latest_version = \"3\" -> (known after apply)",
+  "account_and_student_role_verified": true
+}

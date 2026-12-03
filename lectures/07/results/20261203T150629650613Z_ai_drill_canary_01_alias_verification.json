@@ -1,0 +1,16 @@
+{
+  "kind": "alias_verification",
+  "label": "ai_drill_canary_01",
+  "recorded_at_utc": "2026-12-03T15:06:29.650597+00:00",
+  "status": "completed",
+  "live_primary": "1",
+  "live_unchanged": true,
+  "drill_primary": "1",
+  "drill_additional_weights": {
+    "4": 0.1
+  },
+  "drill_unchanged": true,
+  "probe_file": "20261203T150523824585Z_ai_drill_canary_01_probe.json",
+  "scope": "direct_lambda_invocation",
+  "count": 30
+}

@@ -1,0 +1,23 @@
+{
+  "kind": "plan_verification",
+  "label": "ai_drill_rollback_01",
+  "recorded_at_utc": "2026-12-03T15:19:23.079374+00:00",
+  "status": "completed",
+  "plan_sha256": "eb051da0f0bb6e03cb06011387e49b43e69f64505926c2dc45f7fdcd746e2e9f",
+  "scope": "day7-drill only",
+  "target": "aws_lambda_alias.day7_drill",
+  "before": {
+    "blue": 0.9,
+    "green": 0.1
+  },
+  "after": {
+    "blue": 1.0,
+    "green": 0.0
+  },
+  "live_unchanged": true,
+  "add": 0,
+  "change": 1,
+  "destroy": 0,
+  "apply_authorized": false,
+  "probe_sha256": "04cdd24d41450762b02f1d68c146c7b4f2864f657c46d03514290146800ab479"
+}

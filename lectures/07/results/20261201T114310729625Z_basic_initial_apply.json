@@ -1,0 +1,9 @@
+{
+  "kind": "apply",
+  "label": "basic_initial",
+  "recorded_at_utc": "2026-12-01T11:43:10.729613+00:00",
+  "status": "completed",
+  "summary": "Apply complete! Resources: 36 added, 0 changed, 0 destroyed.",
+  "apply_wall_seconds": 206.743,
+  "plan_sha256": "cbd68ab680f48c49fedc5bb753dcd6d131c36a8e49a46008e6b1fab06a957e86"
+}

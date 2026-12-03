@@ -1,0 +1,130 @@
+{
+  "schema_version": 1,
+  "label": "implementation",
+  "checked_at_utc": "2026-12-01T12:51:19.748474+00:00",
+  "region": "us-east-1",
+  "expected_account_and_student_role_verified": true,
+  "prompt": "桃太郎の話を日本語で3行にまとめてください。",
+  "requested_count": 3,
+  "recorded_count": 3,
+  "lambda_invocations_attempted": 3,
+  "successful_app_responses": 3,
+  "model_response_evidence_count": 3,
+  "scope": "direct_lambda_invocation_does_not_test_cloudfront_cognito_or_api_gateway",
+  "configuration_mutated": false,
+  "qualifier": "$LATEST",
+  "collector_sha256": "7ab7a65d7d308a6db85f825b4f89d78a5ad9d64cdd86077349ee0b76c038686d",
+  "records": [
+    {
+      "model": "us.amazon.nova-lite-v1:0",
+      "provider": "bedrock",
+      "stop_reason": "end_turn",
+      "usage": {
+        "input_tokens": 14,
+        "output_tokens": 67,
+        "total_tokens": 81
+      },
+      "duration_ms": 3335.94,
+      "init_duration_ms": 284.54,
+      "cold_start": true,
+      "billed_duration_ms": 3621.0,
+      "memory_size_mb": 128.0,
+      "provider_status": null,
+      "provider_http_status": null,
+      "provider_error_code": null,
+      "version": "$LATEST",
+      "wall_ms": 5109.071,
+      "invocation_status": 200,
+      "function_error": false,
+      "transport_error": null,
+      "application_status": 200,
+      "application_success": true,
+      "response_excerpt": "桃太郎は、老夫婦に育てられた勇敢な若者でした。  \n悪鬼たちが村を襲うと聞き、鬼ヶ島へと旅立ちました。  \n仲間たちと協力し、悪鬼たちを退治し、平和を取り戻しました。",
+      "error": false,
+      "truncated": false,
+      "stop_complete": true,
+      "sequence": 1
+    },
+    {
+      "model": "us.amazon.nova-lite-v1:0",
+      "provider": "bedrock",
+      "stop_reason": "end_turn",
+      "usage": {
+        "input_tokens": 14,
+        "output_tokens": 68,
+        "total_tokens": 82
+      },
+      "duration_ms": 901.99,
+      "init_duration_ms": null,
+      "cold_start": false,
+      "billed_duration_ms": 902.0,
+      "memory_size_mb": 128.0,
+      "provider_status": null,
+      "provider_http_status": null,
+      "provider_error_code": null,
+      "version": "$LATEST",
+      "wall_ms": 2460.798,
+      "invocation_status": 200,
+      "function_error": false,
+      "transport_error": null,
+      "application_status": 200,
+      "application_success": true,
+      "response_excerpt": "桃太郎は、おじいさんとおばあさんが育てた桃から生まれました。犬、猿、雉が彼の仲間につき、鬼退治を手伝いました。最後に、彼らは悪い鬼を倒し、宝物を持ち帰って村を救いました。",
+      "error": false,
+      "truncated": false,
+      "stop_complete": true,
+      "sequence": 2
+    },
+    {
+      "model": "us.amazon.nova-lite-v1:0",
+      "provider": "bedrock",
+      "stop_reason": "end_turn",
+      "usage": {
+        "input_tokens": 14,
+        "output_tokens": 66,
+        "total_tokens": 80
+      },
+      "duration_ms": 1047.38,
+      "init_duration_ms": null,
+      "cold_start": false,
+      "billed_duration_ms": 1048.0,
+      "memory_size_mb": 128.0,
+      "provider_status": null,
+      "provider_http_status": null,
+      "provider_error_code": null,
+      "version": "$LATEST",
+      "wall_ms": 2435.355,
+      "invocation_status": 200,
+      "function_error": false,
+      "transport_error": null,
+      "application_status": 200,
+      "application_success": true,
+      "response_excerpt": "桃太郎は、小さな桃から生まれた勇敢な少年です。彼は悪い鬼たちを退治し、おじいさんおばあさんに平和を取り戻しました。最後には、桃太郎はたくさんの宝物を持ち帰り、幸せに暮らしました。",
+      "error": false,
+      "truncated": false,
+      "stop_complete": true,
+      "sequence": 3
+    }
+  ],
+  "summary": {
+    "by_version": {
+      "$LATEST": {
+        "n": 3,
+        "errors": 0,
+        "warm_n": 2,
+        "warm_median_ms": 974.685,
+        "cold_n": 1,
+        "duration_unknown_n": 0,
+        "truncated_n": 0,
+        "stop_unknown_n": 0,
+        "stop_noncomplete_n": 0
+      }
+    },
+    "recommendation": {
+      "status": "not_requested",
+      "reasons": [],
+      "human_approval_required": true
+    },
+    "note": "passは数値基準を満たした意味です。回答内容の確認と人の判断・承認は別途必要です。"
+  }
+}

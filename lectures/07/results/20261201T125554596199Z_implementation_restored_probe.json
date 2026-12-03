@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "label": "implementation_restored",
+  "checked_at_utc": "2026-12-01T12:56:01.926149+00:00",
+  "region": "us-east-1",
+  "expected_account_and_student_role_verified": true,
+  "prompt": "桃太郎の話を日本語で3行にまとめてください。",
+  "requested_count": 1,
+  "recorded_count": 1,
+  "lambda_invocations_attempted": 1,
+  "successful_app_responses": 1,
+  "model_response_evidence_count": 1,
+  "scope": "direct_lambda_invocation_does_not_test_cloudfront_cognito_or_api_gateway",
+  "configuration_mutated": false,
+  "qualifier": "$LATEST",
+  "collector_sha256": "7ab7a65d7d308a6db85f825b4f89d78a5ad9d64cdd86077349ee0b76c038686d",
+  "records": [
+    {
+      "model": "us.amazon.nova-lite-v1:0",
+      "provider": "bedrock",
+      "stop_reason": "end_turn",
+      "usage": {
+        "input_tokens": 14,
+        "output_tokens": 50,
+        "total_tokens": 64
+      },
+      "duration_ms": 3104.29,
+      "init_duration_ms": 349.62,
+      "cold_start": true,
+      "billed_duration_ms": 3454.0,
+      "memory_size_mb": 128.0,
+      "provider_status": null,
+      "provider_http_status": null,
+      "provider_error_code": null,
+      "version": "$LATEST",
+      "wall_ms": 5644.435,
+      "invocation_status": 200,
+      "function_error": false,
+      "transport_error": null,
+      "application_status": 200,
+      "application_success": true,
+      "response_excerpt": "昔、ある村に桃太郎という少年がいました。彼は巨大な桃から生まれ、悪い鬼退治のために旅に出ました。最後には鬼を退治し、村に平和をもたらしました。",
+      "error": false,
+      "truncated": false,
+      "stop_complete": true,
+      "sequence": 1
+    }
+  ],
+  "summary": {
+    "by_version": {
+      "$LATEST": {
+        "n": 1,
+        "errors": 0,
+        "warm_n": 0,
+        "warm_median_ms": null,
+        "cold_n": 1,
+        "duration_unknown_n": 0,
+        "truncated_n": 0,
+        "stop_unknown_n": 0,
+        "stop_noncomplete_n": 0
+      }
+    },
+    "recommendation": {
+      "status": "not_requested",
+      "reasons": [],
+      "human_approval_required": true
+    },
+    "note": "passは数値基準を満たした意味です。回答内容の確認と人の判断・承認は別途必要です。"
+  }
+}

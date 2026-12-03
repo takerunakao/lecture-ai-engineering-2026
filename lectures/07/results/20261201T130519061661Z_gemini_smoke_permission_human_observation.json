@@ -1,0 +1,8 @@
+{
+  "kind": "human_observation",
+  "label": "gemini_smoke_permission",
+  "recorded_at_utc": "2026-12-01T13:05:19.061641+00:00",
+  "result": "失敗",
+  "observation": "Secrets ManagerへのGemini APIキーの保存は成功したが、Studentロールにsecretsmanager:GetSecretValueの権限がなく、接続テストでAccessDeniedExceptionが発生した。Google APIへのリクエスト前に停止しているため、APIキー自体の有効性は未確認である。Studentロールの権限は変更せず、最小リクエスト時のみ本人がAPIキーを非表示入力する方式に修正する。",
+  "source": "user_entered_observation_not_automated_verification"
+}

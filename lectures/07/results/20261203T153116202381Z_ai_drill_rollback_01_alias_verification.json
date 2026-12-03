@@ -1,0 +1,14 @@
+{
+  "kind": "alias_verification",
+  "label": "ai_drill_rollback_01",
+  "recorded_at_utc": "2026-12-03T15:31:16.202368+00:00",
+  "status": "completed",
+  "plan_sha256": "eb051da0f0bb6e03cb06011387e49b43e69f64505926c2dc45f7fdcd746e2e9f",
+  "live_primary": "1",
+  "live_unchanged": true,
+  "drill_primary": "1",
+  "drill_additional_weights": {},
+  "apply_wall_seconds": 7.939,
+  "model_invocations_this_step": 0,
+  "scope": "day7-drill only"
+}

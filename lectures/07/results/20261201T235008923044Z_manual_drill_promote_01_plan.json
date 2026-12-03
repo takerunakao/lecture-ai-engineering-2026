@@ -1,0 +1,17 @@
+{
+  "kind": "plan",
+  "label": "manual_drill_promote_01",
+  "recorded_at_utc": "2026-12-01T23:50:08.921402+00:00",
+  "summary": "Plan: 0 to add, 1 to change, 0 to destroy.",
+  "changes": [
+    {
+      "address": "aws_lambda_alias.day7_drill",
+      "actions": [
+        "update"
+      ]
+    }
+  ],
+  "plan_sha256": "ed16a3b73ec03893dd99b8fa47cffa2dc5ae29bd661f988ac765cae5b02799e3",
+  "lambda_block": "",
+  "account_and_student_role_verified": true
+}

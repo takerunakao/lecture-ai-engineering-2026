@@ -1,0 +1,227 @@
+{
+  "kind": "plan",
+  "label": "basic_initial",
+  "recorded_at_utc": "2026-12-01T11:38:30.662012+00:00",
+  "summary": "Plan: 36 to add, 0 to change, 0 to destroy.",
+  "changes": [
+    {
+      "address": "aws_api_gateway_authorizer.cognito",
+      "actions": [
+        "create"
+      ]
+    },
+    {
+      "address": "aws_api_gateway_deployment.chatbot",
+      "actions": [
+        "create"
+      ]
+    },
+    {
+      "address": "aws_api_gateway_gateway_response.cors[\"DEFAULT_4XX\"]",
+      "actions": [
+        "create"
+      ]
+    },
+    {
+      "address": "aws_api_gateway_gateway_response.cors[\"DEFAULT_5XX\"]",
+      "actions": [
+        "create"
+      ]
+    },
+    {
+      "address": "aws_api_gateway_integration.chat_post",
+      "actions": [
+        "create"
+      ]
+    },
+    {
+      "address": "aws_api_gateway_integration.options[\"chat\"]",
+      "actions": [
+        "create"
+      ]
+    },
+    {
+      "address": "aws_api_gateway_integration.options[\"root\"]",
+      "actions": [
+        "create"
+      ]
+    },
+    {
+      "address": "aws_api_gateway_integration_response.options[\"chat\"]",
+      "actions": [
+        "create"
+      ]
+    },
+    {
+      "address": "aws_api_gateway_integration_response.options[\"root\"]",
+      "actions": [
+        "create"
+      ]
+    },
+    {
+      "address": "aws_api_gateway_method.chat_post",
+      "actions": [
+        "create"
+      ]
+    },
+    {
+      "address": "aws_api_gateway_method.options[\"chat\"]",
+      "actions": [
+        "create"
+      ]
+    },
+    {
+      "address": "aws_api_gateway_method.options[\"root\"]",
+      "actions": [
+        "create"
+      ]
+    },
+    {
+      "address": "aws_api_gateway_method_response.options[\"chat\"]",
+      "actions": [
+        "create"
+      ]
+    },
+    {
+      "address": "aws_api_gateway_method_response.options[\"root\"]",
+      "actions": [
+        "create"
+      ]
+    },
+    {
+      "address": "aws_api_gateway_resource.chat",
+      "actions": [
+        "create"
+      ]
+    },
+    {
+      "address": "aws_api_gateway_rest_api.chatbot",
+      "actions": [
+        "create"
+      ]
+    },
+    {
+      "address": "aws_api_gateway_stage.prod",
+      "actions": [
+        "create"
+      ]
+    },
+    {
+      "address": "aws_cloudfront_distribution.website",
+      "actions": [
+        "create"
+      ]
+    },
+    {
+      "address": "aws_cloudfront_origin_access_control.website",
+      "actions": [
+        "create"
+      ]
+    },
+    {
+      "address": "aws_cloudwatch_log_group.chat_lambda",
+      "actions": [
+        "create"
+      ]
+    },
+    {
+      "address": "aws_cognito_user.allowed[0]",
+      "actions": [
+        "create"
+      ]
+    },
+    {
+      "address": "aws_cognito_user_pool.chatbot",
+      "actions": [
+        "create"
+      ]
+    },
+    {
+      "address": "aws_cognito_user_pool_client.chatbot",
+      "actions": [
+        "create"
+      ]
+    },
+    {
+      "address": "aws_iam_role.chat_lambda",
+      "actions": [
+        "create"
+      ]
+    },
+    {
+      "address": "aws_iam_role_policy.chat_lambda_bedrock",
+      "actions": [
+        "create"
+      ]
+    },
+    {
+      "address": "aws_iam_role_policy_attachment.chat_lambda_basic",
+      "actions": [
+        "create"
+      ]
+    },
+    {
+      "address": "aws_lambda_function.chat",
+      "actions": [
+        "create"
+      ]
+    },
+    {
+      "address": "aws_lambda_permission.api_gateway",
+      "actions": [
+        "create"
+      ]
+    },
+    {
+      "address": "aws_s3_bucket.website",
+      "actions": [
+        "create"
+      ]
+    },
+    {
+      "address": "aws_s3_bucket_cors_configuration.website",
+      "actions": [
+        "create"
+      ]
+    },
+    {
+      "address": "aws_s3_bucket_policy.website",
+      "actions": [
+        "create"
+      ]
+    },
+    {
+      "address": "aws_s3_bucket_public_access_block.website",
+      "actions": [
+        "create"
+      ]
+    },
+    {
+      "address": "aws_s3_object.config_js",
+      "actions": [
+        "create"
+      ]
+    },
+    {
+      "address": "aws_s3_object.frontend[\"assets/index-CcxwEGk7.css\"]",
+      "actions": [
+        "create"
+      ]
+    },
+    {
+      "address": "aws_s3_object.frontend[\"assets/index-Y9S7VBKr.js\"]",
+      "actions": [
+        "create"
+      ]
+    },
+    {
+      "address": "aws_s3_object.index_html",
+      "actions": [
+        "create"
+      ]
+    }
+  ],
+  "plan_sha256": "cbd68ab680f48c49fedc5bb753dcd6d131c36a8e49a46008e6b1fab06a957e86",
+  "lambda_block": "  # aws_lambda_function.chat will be created\n  + resource \"aws_lambda_function\" \"chat\" {\n      + architectures                  = (known after apply)\n      + arn                            = (known after apply)\n      + code_sha256                    = (known after apply)\n      + filename                       = \"./.build/chat_lambda.zip\"\n      + function_name                  = \"simplechat-chat\"\n      + handler                        = \"index.lambda_handler\"\n      + id                             = (known after apply)\n      + invoke_arn                     = (known after apply)\n      + last_modified                  = (known after apply)\n      + memory_size                    = 128\n      + package_type                   = \"Zip\"\n      + publish                        = false\n      + qualified_arn                  = (known after apply)\n      + qualified_invoke_arn           = (known after apply)\n      + region                         = \"us-east-1\"\n      + reserved_concurrent_executions = -1\n      + response_streaming_invoke_arn  = (known after apply)\n      + role                           = (known after apply)\n      + runtime                        = \"python3.14\"\n      + signing_job_arn                = (known after apply)\n      + signing_profile_version_arn    = (known after apply)\n      + skip_destroy                   = false\n      + source_code_hash               = \"brxEawySDbKyPxuBaYHMWxOTTst568fAsfmeVyulcu0=\"\n      + source_code_size               = (known after apply)\n      + tags_all                       = {\n          + \"Environment\" = \"Dev\"\n          + \"ManagedBy\"   = \"Terraform\"\n          + \"Project\"     = \"simplechat\"\n        }\n      + timeout                        = 30\n      + version                        = (known after apply)\n\n      + environment {\n          + variables = {\n              + \"MODEL_ID\"                = \"us.amazon.nova-lite-v1:0\"\n              + \"SHARED_BEDROCK_ROLE_ARN\" = \"arn:aws:iam::<ACCOUNT_ID>:role/simplechat-shared-bedrock\"\n            }\n        }\n\n      + ephemeral_storage (known after apply)\n\n      + logging_config (known after apply)\n\n      + tracing_config (known after apply)\n    }\n\n  # aws_lambda_permission.api_gateway will be created\n  + resource \"aws_lambda_permission\" \"api_gateway\" {\n      + action              = \"lambda:InvokeFunction\"\n      + function_name       = \"simplechat-chat\"\n      + id                  = (known after apply)\n      + principal           = \"apigateway.amazonaws.com\"\n      + region              = \"us-east-1\"\n      + source_arn          = (known after apply)\n      + statement_id        = \"AllowAPIGatewayInvoke\"\n      + statement_id_prefix = (known after apply)\n    }\n\n  # aws_s3_bucket.website will be created\n  + resource \"aws_s3_bucket\" \"website\" {\n      + acceleration_status         = (known after apply)\n      + acl                         = (known after apply)\n      + arn                         = (known after apply)\n      + bucket                      = (known after apply)\n      + bucket_domain_name          = (known after apply)\n      + bucket_namespace            = (known after apply)\n      + bucket_prefix               = \"simplechat-web-\"\n      + bucket_region               = (known after apply)\n      + bucket_regional_domain_name = (known after apply)\n      + force_destroy               = true\n      + hosted_zone_id              = (known after apply)\n      + id                          = (known after apply)\n      + object_lock_enabled         = (known after apply)\n      + policy                      = (known after apply)\n      + region                      = \"us-east-1\"\n      + request_payer               = (known after apply)\n      + tags_all                    = {\n          + \"Environment\" = \"Dev\"\n          + \"ManagedBy\"   = \"Terraform\"\n          + \"Project\"     = \"simplechat\"\n        }\n      + website_domain              = (known after apply)\n      + website_endpoint            = (known after apply)\n\n      + cors_rule (known after apply)\n\n      + grant (known after apply)\n\n      + lifecycle_rule (known after apply)\n\n      + logging (known after apply)\n\n      + object_lock_configuration (known after apply)\n\n      + replication_configuration (known after apply)\n\n      + server_side_encryption_configuration (known after apply)\n\n      + versioning (known after apply)\n\n      + website (known after apply)\n    }\n\n  # aws_s3_bucket_cors_configuration.website will be created\n  + resource \"aws_s3_bucket_cors_configuration\" \"website\" {\n      + bucket = (known after apply)\n      + id     = (known after apply)\n      + region = \"us-east-1\"\n\n      + cors_rule {\n          + allowed_headers = [\n              + \"*\",\n            ]\n          + allowed_methods = [\n              + \"GET\",\n              + \"HEAD\",\n            ]\n          + allowed_origins = [\n              + \"*\",\n            ]\n          + expose_headers  = []\n            id              = null\n          + max_age_seconds = 3000\n        }\n    }\n\n  # aws_s3_bucket_policy.website will be created\n  + resource \"aws_s3_bucket_policy\" \"website\" {\n      + bucket = (known after apply)\n      + id     = (known after apply)\n      + policy = (known after apply)\n      + region = \"us-east-1\"\n    }\n\n  # aws_s3_bucket_public_access_block.website will be created\n  + resource \"aws_s3_bucket_public_access_block\" \"website\" {\n      + block_public_acls       = true\n      + block_public_policy     = true\n      + bucket                  = (known after apply)\n      + id                      = (known after apply)\n      + ignore_public_acls      = true\n      + region                  = \"us-east-1\"\n      + restrict_public_buckets = true\n    }\n\n  # aws_s3_object.config_js will be created\n  + resource \"aws_s3_object\" \"config_js\" {\n      + acl                    = (known after apply)\n      + arn                    = (known after apply)\n      + bucket                 = (known after apply)\n      + bucket_key_enabled     = (known after apply)\n      + cache_control          = \"no-cache\"\n      + checksum_crc32         = (known after apply)\n      + checksum_crc32c        = (known after apply)\n      + checksum_crc64nvme     = (known after apply)\n      + checksum_sha1          = (known after apply)\n      + checksum_sha256        = (known after apply)\n      + content                = (known after apply)\n      + content_type           = \"application/javascript\"\n      + etag                   = (known after apply)\n      + force_destroy          = false\n      + id                     = (known after apply)\n      + key                    = \"config.js\"\n      + kms_key_id             = (known after apply)\n      + region                 = \"us-east-1\"\n      + server_side_encryption = (known after apply)\n      + storage_class          = (known after apply)\n      + tags_all               = {\n          + \"Environment\" = \"Dev\"\n          + \"ManagedBy\"   = \"Terraform\"\n          + \"Project\"     = \"simplechat\"\n        }\n      + version_id             = (known after apply)\n    }\n\n  # aws_s3_object.frontend[\"assets/index-CcxwEGk7.css\"] will be created\n  + resource \"aws_s3_object\" \"frontend\" {\n      + acl                    = (known after apply)\n      + arn                    = (known after apply)\n      + bucket                 = (known after apply)\n      + bucket_key_enabled     = (known after apply)\n      + checksum_crc32         = (known after apply)\n      + checksum_crc32c        = (known after apply)\n      + checksum_crc64nvme     = (known after apply)\n      + checksum_sha1          = (known after apply)\n      + checksum_sha256        = (known after apply)\n      + content_type           = \"text/css\"\n      + etag                   = \"af67ed714e0704e97e2ef2475b40ab1b\"\n      + force_destroy          = false\n      + id                     = (known after apply)\n      + key                    = \"assets/index-CcxwEGk7.css\"\n      + kms_key_id             = (known after apply)\n      + region                 = \"us-east-1\"\n      + server_side_encryption = (known after apply)\n      + source                 = \"./../frontend/build/assets/index-CcxwEGk7.css\"\n      + storage_class          = (known after apply)\n      + tags_all               = {\n          + \"Environment\" = \"Dev\"\n          + \"ManagedBy\"   = \"Terraform\"\n          + \"Project\"     = \"simplechat\"\n        }\n      + version_id             = (known after apply)\n    }\n\n  # aws_s3_object.frontend[\"assets/index-Y9S7VBKr.js\"] will be created\n  + resource \"aws_s3_object\" \"frontend\" {\n      + acl                    = (known after apply)\n      + arn                    = (known after apply)\n      + bucket                 = (known after apply)\n      + bucket_key_enabled     = (known after apply)\n      + checksum_crc32         = (known after apply)\n      + checksum_crc32c        = (known after apply)\n      + checksum_crc64nvme     = (known after apply)\n      + checksum_sha1          = (known after apply)\n      + checksum_sha256        = (known after apply)\n      + content_type           = \"application/javascript\"\n      + etag                   = \"799bd69ef2ea4fdfcf849ec9ffedbb96\"\n      + force_destroy          = false\n      + id                     = (known after apply)\n      + key                    = \"assets/index-Y9S7VBKr.js\"\n      + kms_key_id             = (known after apply)\n      + region                 = \"us-east-1\"\n      + server_side_encryption = (known after apply)\n      + source                 = \"./../frontend/build/assets/index-Y9S7VBKr.js\"\n      + storage_class          = (known after apply)\n      + tags_all               = {\n          + \"Environment\" = \"Dev\"\n          + \"ManagedBy\"   = \"Terraform\"\n          + \"Project\"     = \"simplechat\"\n        }\n      + version_id             = (known after apply)\n    }\n\n  # aws_s3_object.index_html will be created\n  + resource \"aws_s3_object\" \"index_html\" {\n      + acl                    = (known after apply)\n      + arn                    = (known after apply)\n      + bucket                 = (known after apply)\n      + bucket_key_enabled     = (known after apply)\n      + cache_control          = \"no-cache\"\n      + checksum_crc32         = (known after apply)\n      + checksum_crc32c        = (known after apply)\n      + checksum_crc64nvme     = (known after apply)\n      + checksum_sha1          = (known after apply)\n      + checksum_sha256        = (known after apply)\n      + content                = <<-EOT\n            <!DOCTYPE html>\n            <html lang=\"ja\">\n              <head>\n                <meta charset=\"utf-8\" />\n                <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\" />\n                <meta name=\"theme-color\" content=\"#000000\" />\n                <meta\n                  name=\"description\"\n                  content=\"Amazon Bedrock を使用したチャットボットアプリケーション\"\n                />\n                <title>Bedrock チャットボット</title>\n                <!-- デプロイ時に、Terraform がここに config.js（API の URL など）を読み込むタグを差し込む -->\n                <script type=\"module\" crossorigin src=\"/assets/index-Y9S7VBKr.js\"></script>\n                <link rel=\"stylesheet\" crossorigin href=\"/assets/index-CcxwEGk7.css\">\n              <script src=\"/config.js\"></script></head>\n              <body>\n                <noscript>このアプリを実行するには、JavaScriptを有効にする必要があります。</noscript>\n                <div id=\"root\"></div>\n              </body>\n            </html>\n        EOT\n      + content_type           = \"text/html\"\n      + etag                   = (known after apply)\n      + force_destroy          = false\n      + id                     = (known after apply)\n      + key                    = \"index.html\"\n      + kms_key_id             = (known after apply)\n      + region                 = \"us-east-1\"\n      + server_side_encryption = (known after apply)\n      + storage_class          = (known after apply)\n      + tags_all               = {\n          + \"Environment\" = \"Dev\"\n          + \"ManagedBy\"   = \"Terraform\"\n          + \"Project\"     = \"simplechat\"\n        }\n      + version_id             = (known after apply)\n    }\n\nPlan: 36 to add, 0 to change, 0 to destroy.\n\nChanges to Outputs:\n  + api_gateway_url            = (known after apply)\n  + aws_account_id             = \"<ACCOUNT_ID>\"\n  + aws_region                 = \"us-east-1\"\n  + chat_api_endpoint          = (known after apply)\n  + chat_lambda_function_name  = \"simplechat-chat\"\n  + cloudfront_distribution_id = (known after apply)\n  + cloudfront_url             = (known after apply)\n  + model_id                   = \"us.amazon.nova-lite-v1:0\"\n  + user_pool_client_id        = (known after apply)\n  + user_pool_id               = (known after apply)\n  + website_bucket_name        = (known after apply)",
+  "account_and_student_role_verified": true
+}

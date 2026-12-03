@@ -1,0 +1,10 @@
+{
+  "kind": "plan",
+  "label": "manual_drill_final_01",
+  "recorded_at_utc": "2026-12-01T23:58:44.171060+00:00",
+  "summary": "No changes.",
+  "changes": [],
+  "plan_sha256": "bf2686c0e2f311359ddca7be4cf91dca168249b8a50aa0e16685a7a697e295cb",
+  "lambda_block": "",
+  "account_and_student_role_verified": true
+}

@@ -1,0 +1,10 @@
+{
+  "kind": "plan",
+  "label": "mac_resume_01",
+  "recorded_at_utc": "2026-12-02T22:48:00.463393+00:00",
+  "summary": "No changes.",
+  "changes": [],
+  "plan_sha256": "0ad2bb3f2ae2386e813cd4f3b7b2854f318448f879c5b345568dea55817cfa38",
+  "lambda_block": "",
+  "account_and_student_role_verified": true
+}

@@ -1,0 +1,16 @@
+{
+  "kind": "alias_verification",
+  "label": "ai_drill_green_01",
+  "recorded_at_utc": "2026-12-03T14:57:40.652860+00:00",
+  "status": "completed",
+  "blue": "1",
+  "green": "4",
+  "live_primary": "1",
+  "live_unchanged": true,
+  "drill_primary": "1",
+  "drill_additional_weights": {
+    "4": 0.1
+  },
+  "plan_sha256": "3818a7f99de25bdfef379ba09aeb8cc2ac9fd9726878548e5ef8cf1d59325c0b",
+  "model_invocations_this_step": 0
+}

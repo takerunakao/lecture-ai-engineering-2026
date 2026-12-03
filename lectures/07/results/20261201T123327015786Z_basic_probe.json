@@ -1,0 +1,130 @@
+{
+  "schema_version": 1,
+  "label": "basic",
+  "checked_at_utc": "2026-12-01T12:33:39.037204+00:00",
+  "region": "us-east-1",
+  "expected_account_and_student_role_verified": true,
+  "prompt": "桃太郎の話を日本語で3行にまとめてください。",
+  "requested_count": 3,
+  "recorded_count": 3,
+  "lambda_invocations_attempted": 3,
+  "successful_app_responses": 3,
+  "model_response_evidence_count": 3,
+  "scope": "direct_lambda_invocation_does_not_test_cloudfront_cognito_or_api_gateway",
+  "configuration_mutated": false,
+  "qualifier": "$LATEST",
+  "collector_sha256": "7ab7a65d7d308a6db85f825b4f89d78a5ad9d64cdd86077349ee0b76c038686d",
+  "records": [
+    {
+      "model": "us.amazon.nova-lite-v1:0",
+      "provider": "bedrock",
+      "stop_reason": "end_turn",
+      "usage": {
+        "input_tokens": 14,
+        "output_tokens": 84,
+        "total_tokens": 98
+      },
+      "duration_ms": 3569.11,
+      "init_duration_ms": 331.4,
+      "cold_start": true,
+      "billed_duration_ms": 3901.0,
+      "memory_size_mb": 128.0,
+      "provider_status": null,
+      "provider_http_status": null,
+      "provider_error_code": null,
+      "version": "$LATEST",
+      "wall_ms": 5414.155,
+      "invocation_status": 200,
+      "function_error": false,
+      "transport_error": null,
+      "application_status": 200,
+      "application_success": true,
+      "response_excerpt": "桃太郎は、小さな桃から生まれた少年で、悪い鬼退治のために旅に出ました。犬、猿、雉の三匹の友人と力を合わせて、鬼退治に成功し、桃太郎の家へと戻りました。桃太郎の勇気と友情が、悪を打ち負かし、平和をもたらした物語です。",
+      "error": false,
+      "truncated": false,
+      "stop_complete": true,
+      "sequence": 1
+    },
+    {
+      "model": "us.amazon.nova-lite-v1:0",
+      "provider": "bedrock",
+      "stop_reason": "end_turn",
+      "usage": {
+        "input_tokens": 14,
+        "output_tokens": 79,
+        "total_tokens": 93
+      },
+      "duration_ms": 1316.96,
+      "init_duration_ms": null,
+      "cold_start": false,
+      "billed_duration_ms": 1317.0,
+      "memory_size_mb": 128.0,
+      "provider_status": null,
+      "provider_http_status": null,
+      "provider_error_code": null,
+      "version": "$LATEST",
+      "wall_ms": 2719.954,
+      "invocation_status": 200,
+      "function_error": false,
+      "transport_error": null,
+      "application_status": 200,
+      "application_success": true,
+      "response_excerpt": "桃太郎は、小さな桃から生まれた少年で、悪い鬼退治の英雄です。犬、猿、雉の3匹の友達と共に、遠い島の鬼ヶ島へ向かい、悪鬼たちを退治しました。桃太郎は正義と勇気の象徴として、多くの人に愛されています。",
+      "error": false,
+      "truncated": false,
+      "stop_complete": true,
+      "sequence": 2
+    },
+    {
+      "model": "us.amazon.nova-lite-v1:0",
+      "provider": "bedrock",
+      "stop_reason": "end_turn",
+      "usage": {
+        "input_tokens": 14,
+        "output_tokens": 85,
+        "total_tokens": 99
+      },
+      "duration_ms": 1096.19,
+      "init_duration_ms": null,
+      "cold_start": false,
+      "billed_duration_ms": 1097.0,
+      "memory_size_mb": 128.0,
+      "provider_status": null,
+      "provider_http_status": null,
+      "provider_error_code": null,
+      "version": "$LATEST",
+      "wall_ms": 2492.868,
+      "invocation_status": 200,
+      "function_error": false,
+      "transport_error": null,
+      "application_status": 200,
+      "application_success": true,
+      "response_excerpt": "昔々、ある村に年老いた夫婦がいました。彼らには子供がおらず、ある日、村の人に「お前たちの願いを聞くから、家の庭に落ちている桃を食べるな」と言う老人が現れ、彼らに桃を与えました。その桃を食べた老婆が元気になり、やがて桃太郎が生まれました。",
+      "error": false,
+      "truncated": false,
+      "stop_complete": true,
+      "sequence": 3
+    }
+  ],
+  "summary": {
+    "by_version": {
+      "$LATEST": {
+        "n": 3,
+        "errors": 0,
+        "warm_n": 2,
+        "warm_median_ms": 1206.575,
+        "cold_n": 1,
+        "duration_unknown_n": 0,
+        "truncated_n": 0,
+        "stop_unknown_n": 0,
+        "stop_noncomplete_n": 0
+      }
+    },
+    "recommendation": {
+      "status": "not_requested",
+      "reasons": [],
+      "human_approval_required": true
+    },
+    "note": "passは数値基準を満たした意味です。回答内容の確認と人の判断・承認は別途必要です。"
+  }
+}

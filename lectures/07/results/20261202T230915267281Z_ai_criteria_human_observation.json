@@ -1,0 +1,8 @@
+{
+  "kind": "human_observation",
+  "label": "ai_criteria",
+  "recorded_at_utc": "2026-12-02T23:09:15.266826+00:00",
+  "result": "成功",
+  "observation": "AIエージェントにNova LiteのmaxTokensを512から16へ変更する実験を委任する。利用者向けliveはBlue v1の100%を維持し、検証専用day7-drillで90%・10%のカナリア観測を行う。エラー、ウォーム時の処理時間、終了理由、出力打切り、回答内容を評価する。打切りや回答品質の重大な問題を確認した場合は全面切替を否認する。デプロイ前、観測後の判断、最終適用前の3段階で本人が承認する。",
+  "source": "user_entered_observation_not_automated_verification"
+}

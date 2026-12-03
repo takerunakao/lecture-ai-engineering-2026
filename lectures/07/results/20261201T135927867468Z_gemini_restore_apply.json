@@ -1,0 +1,9 @@
+{
+  "kind": "apply",
+  "label": "gemini_restore",
+  "recorded_at_utc": "2026-12-01T13:59:27.867458+00:00",
+  "status": "completed",
+  "summary": "Apply complete! Resources: 0 added, 1 changed, 1 destroyed.",
+  "apply_wall_seconds": 24.489,
+  "plan_sha256": "124c68784840ea1f16c631fdc38abd72c3bb1bd1eaaf57934b8b63f352ff7018"
+}

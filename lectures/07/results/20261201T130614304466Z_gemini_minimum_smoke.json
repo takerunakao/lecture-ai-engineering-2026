@@ -1,0 +1,22 @@
+{
+  "kind": "smoke",
+  "label": "gemini_minimum",
+  "recorded_at_utc": "2026-12-01T13:06:14.304450+00:00",
+  "status": "completed",
+  "model": "gemini-3.5-flash-lite",
+  "finish_reason": "STOP",
+  "usage": {
+    "promptTokenCount": 9,
+    "candidatesTokenCount": 71,
+    "totalTokenCount": 80,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 9
+      }
+    ],
+    "serviceTier": "standard"
+  },
+  "elapsed_ms": 1227.31,
+  "response_excerpt": "・桃から生まれた桃太郎が、犬・猿・キジを仲間にして鬼ヶ島へ鬼退治に向かう。\n・道中で手に入れた仲間たちと協力し、見事に鬼をこらしめる。\n・宝物を持って村へ帰り、おじいさんとおばあさんと幸せに暮らした。"
+}

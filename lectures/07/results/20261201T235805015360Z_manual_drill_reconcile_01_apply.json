@@ -1,0 +1,9 @@
+{
+  "kind": "apply",
+  "label": "manual_drill_reconcile_01",
+  "recorded_at_utc": "2026-12-01T23:58:05.015345+00:00",
+  "status": "completed",
+  "summary": "Apply complete! Resources: 0 added, 0 changed, 0 destroyed.",
+  "apply_wall_seconds": 12.131,
+  "plan_sha256": "d51833fe568cc7a1b3f7af76b5541d02cf2eec863dc606ba1525db3b8903fccc"
+}

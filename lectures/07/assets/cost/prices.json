@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "assumptions_date": "2026-12-01",
+  "currency": "USD",
+  "region": "us-east-1",
+  "free_allowances_deducted": false,
+  "taxes_and_credits_included": false,
+  "nova_lite": {
+    "provider": "bedrock",
+    "model_ids": ["us.amazon.nova-lite-v1:0", "amazon.nova-lite-v1:0"],
+    "input_usd_per_million_tokens": "0.06",
+    "output_usd_per_million_tokens": "0.24",
+    "price_basis": "Standard on-demand text inference; course example and an AWS official article with a us-east-1 Nova Lite example.",
+    "verification_limit": "The current Bedrock pricing page's dynamic Nova table did not expose its numeric rows in this research. These values were not directly reverified from that dynamic table. Recheck the official table for the deployment date.",
+    "sources": [
+      "https://aws.amazon.com/bedrock/pricing/",
+      "https://aws.amazon.com/blogs/migration-and-modernization/migrate-your-ai-workloads-to-amazon-bedrock-with-aws-transform/",
+      "https://aws.amazon.com/blogs/machine-learning/effective-cost-optimization-strategies-for-amazon-bedrock/"
+    ]
+  },
+  "lambda": {
+    "architecture": "x86_64",
+    "usd_per_gb_second": "0.0000166667",
+    "usd_per_million_requests": "0.20",
+    "source": "https://aws.amazon.com/lambda/pricing/"
+  },
+  "api_gateway_rest": {
+    "usd_per_million_requests": "3.50",
+    "response_transfer_usd_per_gb": "0.09",
+    "source": "https://aws.amazon.com/api-gateway/pricing/"
+  },
+  "cloudfront_japan": {
+    "transfer_usd_per_gb": "0.114",
+    "https_usd_per_10000_requests": "0.012",
+    "invalidation_usd_per_path_after_allowance": "0.005",
+    "source": "https://aws.amazon.com/cloudfront/pricing/pay-as-you-go/"
+  },
+  "s3_standard": {
+    "storage_usd_per_gb_month": "0.023",
+    "write_list_usd_per_1000_requests": "0.005",
+    "read_usd_per_1000_requests": "0.0004",
+    "sources": [
+      "https://aws.amazon.com/s3/pricing/",
+      "https://docs.aws.amazon.com/ja_jp/solutions/latest/live-streaming-on-aws-with-amazon-s3/cost-example-1.html"
+    ]
+  },
+  "cognito": {
+    "assumed_tier": "ESSENTIALS",
+    "usd_per_monthly_active_user": "0.015",
+    "tier_note": "The upstream Terraform does not explicitly set user_pool_tier. CreateUserPool defaults to ESSENTIALS. Verify the actual deployed tier; this calculator assumes Essentials and does not infer it from a Lambda probe.",
+    "sources": [
+      "https://aws.amazon.com/cognito/pricing/",
+      "https://docs.aws.amazon.com/cognito-user-identity-pools/latest/APIReference/API_CreateUserPool.html"
+    ]
+  },
+  "cloudwatch_logs": {
+    "standard_ingest_usd_per_gb": "0.50",
+    "compressed_storage_usd_per_gb_month": "0.03",
+    "source": "https://aws.amazon.com/cloudwatch/pricing/"
+  },
+  "secrets_manager": {
+    "usd_per_secret_month": "0.40",
+    "usd_per_10000_requests": "0.05",
+    "source": "https://aws.amazon.com/secrets-manager/pricing/"
+  }
+}

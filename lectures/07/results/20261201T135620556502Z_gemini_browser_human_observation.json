@@ -1,0 +1,8 @@
+{
+  "kind": "human_observation",
+  "label": "gemini_browser",
+  "recorded_at_utc": "2026-12-01T13:56:20.556483+00:00",
+  "result": "成功",
+  "observation": "3行で、桃から生まれ、仲間達と出会って鬼退治、めでたしめでたしまで出力された",
+  "source": "user_entered_observation_not_automated_verification"
+}

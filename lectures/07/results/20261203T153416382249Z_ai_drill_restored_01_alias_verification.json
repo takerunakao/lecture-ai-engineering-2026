@@ -1,0 +1,15 @@
+{
+  "kind": "alias_verification",
+  "label": "ai_drill_restored_01",
+  "recorded_at_utc": "2026-12-03T15:34:16.382235+00:00",
+  "status": "completed",
+  "technical_check_pass": true,
+  "live_primary": "1",
+  "drill_primary": "1",
+  "drill_additional_weights": {},
+  "live_unchanged": true,
+  "drill_unchanged": true,
+  "probe_file": "20261203T153400978349Z_ai_drill_restored_01_probe.json",
+  "count": 5,
+  "human_quality_review_required": true
+}

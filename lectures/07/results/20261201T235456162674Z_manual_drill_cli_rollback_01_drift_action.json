@@ -1,0 +1,13 @@
+{
+  "kind": "drift_action",
+  "label": "manual_drill_cli_rollback_01",
+  "recorded_at_utc": "2026-12-01T23:54:56.162646+00:00",
+  "alias": "day7-drill",
+  "previous_version": "3",
+  "requested_version": "1",
+  "observed_version": "1",
+  "live_before": "1",
+  "live_after": "1",
+  "update_api_wall_seconds": 2.21,
+  "terraform_configuration_changed": false
+}

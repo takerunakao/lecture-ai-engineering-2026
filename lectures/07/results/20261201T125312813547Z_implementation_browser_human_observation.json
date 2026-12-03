@@ -1,0 +1,8 @@
+{
+  "kind": "human_observation",
+  "label": "implementation_browser",
+  "recorded_at_utc": "2026-12-01T12:53:12.813529+00:00",
+  "result": "成功",
+  "observation": "3行にはなったが、鬼退治を完了するところまでは話が進まなかった。",
+  "source": "user_entered_observation_not_automated_verification"
+}

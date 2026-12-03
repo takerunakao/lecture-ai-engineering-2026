@@ -1,0 +1,7 @@
+{
+  "kind": "api_check",
+  "label": "unauthenticated",
+  "recorded_at_utc": "2026-12-01T12:32:53.472947+00:00",
+  "http_status": 401,
+  "expected_401": true
+}
