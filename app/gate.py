@@ -34,7 +34,41 @@ EXPERIMENT = "lec08-gate"
 
 # 回答の中の出典「第N回・PDF p.N」。N（回）を取り出す
 CITATION = re.compile(r"第\s*(\d+)\s*回\s*[・･、,]?\s*PDF\s*p\.?\s*\d+")
-CHECK_NAMES = {"citation": "出典", "searched": "検索", "no_search_error": "検索エラーなし", "expected_lecture": "根拠の回"}
+# 出典の開始条件は既存の CITATION を共有し、後続のページを同じ回に対応づける。
+_FIRST_PAGE = re.compile(r"\d+$")
+_NEXT_PAGE = re.compile(r"[^\S\n]*(?P<sep>[,，、・･]|[-‐‑–—−〜～~])[^\S\n]*(?P<prefix>p\.?[^\S\n]*)?(?P<page>\d+)")
+
+
+def cited_pages_retrieved(answer: str, retrieved: set[tuple[int, int]]) -> bool:
+    """各出典の全ページが同じ質問の検索結果にあるか。範囲は両端を含む。"""
+    found = False
+    for citation in CITATION.finditer(answer):
+        found = True
+        lecture = int(citation.group(1))
+        previous = int(_FIRST_PAGE.search(citation.group()).group())
+        if (lecture, previous) not in retrieved:
+            return False
+        pos = citation.end()
+        while tail := _NEXT_PAGE.match(answer, pos):
+            # 「p.52、2つの手法」の 2 はページ列挙に含めない。
+            if (tail["sep"] in ",，、・･" and not tail["prefix"]
+                    and answer[tail.end():tail.end()+1].isalpha()):
+                break
+            page = int(tail["page"])
+            if tail["sep"] in ",，、・･":
+                if (lecture, page) not in retrieved:
+                    return False
+            else:
+                # 巨大な範囲や逆順を展開しない。
+                if page < previous or page - previous + 1 > len(retrieved):
+                    return False
+                if any((lecture, p) not in retrieved for p in range(previous + 1, page + 1)):
+                    return False
+            previous, pos = page, tail.end()
+    return found
+
+
+CHECK_NAMES = {"citation": "出典", "searched": "検索", "no_search_error": "検索エラーなし", "expected_lecture": "根拠の回", "cited_pages_retrieved": "出典のページ"}
 
 # 答えを決めるもの（モデル・指示・参照データ・行動・物差し）と、run に記録する項目の対応
 CATEGORIES = {
@@ -42,6 +76,7 @@ CATEGORIES = {
     "指示": ["instructions_sha"],
     "参照データ": ["index_sha", "embedding_model", "rag_top_k"],
     "行動（ツール）": ["tools_sha"],
+    "判定ルール": ["judge"],
     "物差し（評価セット）": ["eval_set", "eval_set_sha"],
 }
 
@@ -120,7 +155,7 @@ def fingerprint(agent_module, config: dict) -> dict:
         "rag_top_k": app_config.RAG_TOP_K,
         "eval_set": f"{config['eval_set']} {config['eval_set_version']}",
         "eval_set_sha": sha((ROOT / config["eval_set"]).read_bytes()),
-        "judge": "ルール判定（LLM 採点なし）",
+        "judge": "ルール判定（LLM 採点なし）+ cited_pages_retrieved v1",
     }
 
 
@@ -157,12 +192,12 @@ def check_answer(answer: str, called: list[str], search_errors: list[str], expec
     retrieved は、検索で取得したページの (回, ページ) の集まり。例: {(2, 51), (2, 52)}
     """
     cited = {int(n) for n in CITATION.findall(answer)}
-    # TODO(第8回 宿題・実装): 回答に書いたページが retrieved に含まれるかを確かめるルールを足そう
     return {
         "citation": bool(cited),
         "searched": "search_materials" in called,
         "no_search_error": not search_errors,
         "expected_lecture": expect_lecture in cited,
+        "cited_pages_retrieved": cited_pages_retrieved(answer, retrieved),
     }
 
 
