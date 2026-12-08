@@ -16,3 +16,11 @@ learning_log/
 # Day2 model weights and checkpoints
 lectures/02/results/*/adapter/
 lectures/02/results/*/checkpoints/
+
+# Day8: MLflow and private artifacts
+.cache/rag/
+.cache/mlflow/
+mlflow.db
+mlruns/
+mlartifacts/
+lectures/08/.private/
